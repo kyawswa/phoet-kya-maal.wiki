@@ -26,11 +26,14 @@ User က သူကြိုက်နှစ်သက်ရာ package ကို�
 ## Admin UI
 
 ![Admin UI](https://drive.google.com/uc?export=view&id=1Vb-CQ9PmxNu3hD3fXpKkyPZRqqCSRqsz)
+https://drive.google.com/file/d/1Vb-CQ9PmxNu3hD3fXpKkyPZRqqCSRqsz/view?usp=sharing
 
 ## User UI
 
 ![User UI](https://drive.google.com/uc?export=view&id=1bkdNXpPwzw9iHauObkh8HUFEmxP_Fm0a)
+https://drive.google.com/file/d/1bkdNXpPwzw9iHauObkh8HUFEmxP_Fm0a/view?usp=sharing
 
 ## Delivery-man UI
 
 ![Delivery-man UI](https://drive.google.com/uc?export=view&id=1Kv0Z_5JqowneUllHgQ6TFHyG_eMynxFw)
+https://drive.google.com/file/d/1Kv0Z_5JqowneUllHgQ6TFHyG_eMynxFw/view?usp=sharing

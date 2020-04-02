@@ -4,6 +4,6 @@
 ## flutter
 `1.12.13+`
 
-We are using BLOC for state management in following layer.
+We are using BLOC for state management in the following layer.
 
 `UI <-> BLOC <-> Service <-> Repository`
